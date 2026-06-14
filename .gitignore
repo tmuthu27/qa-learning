@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Coverage
+coverage/
+
+# Temporary files
+*.tmp
